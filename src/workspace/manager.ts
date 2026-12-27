@@ -232,6 +232,7 @@ export class Workspace {
     rl.close();
 
     const remaining = Math.max(0, totalLines - actualEnd);
+    stream.destroy();
     return {
       path: rel,
       sizeBytes: stat.size,
